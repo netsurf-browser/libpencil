@@ -1,6 +1,6 @@
 # Component settings
 COMPONENT := pencil
-COMPONENT_VERSION := 0.0.5
+COMPONENT_VERSION := 0.0.6
 # Default to a static library
 COMPONENT_TYPE ?= lib-static
 
